@@ -559,7 +559,7 @@ p{ margin: 0; }
 .brochures-intro{ max-width: 680px; margin: 0 auto 40px; }
 .brochures-intro h2{ font-size: clamp(26px, 3.4vw, 38px); line-height: 1.2; margin-bottom: 12px; }
 .brochure-cards{
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
   max-width: var(--max-width); margin: 0 auto;
   align-items: start;
 }
